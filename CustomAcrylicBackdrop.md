@@ -1,4 +1,12 @@
 ## CustomAcrylicBackdrop
+
+## Properties (WinUI3 IDL)
+
+| Name | IsDependencyProperty | Description |
+|---|---|---|
+| `Kind` | :check_box: | `Microsoft.UI.Composition.SystemBackdrops.DesktopAcrylicKind` property. |
+| `RequestedTheme` | :check_box: | `Microsoft.UI.Xaml.ElementTheme` property. |
+
 A customizable acrylic backdrop with bindable properties, and can be set as active when the window is inactive.
 
 |Property| Type | DependencyProperty? |

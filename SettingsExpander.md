@@ -1,6 +1,25 @@
 ## SettingsExpander --- *namespace `SettingsExpander`*
+
+## Properties (WinUI3 IDL)
+
+| Name | IsDependencyProperty | Description |
+|---|---|---|
+| `Content` | :check_box: | Properties |
+| `Header` | :check_box: | Properties |
+| `Description` | :check_box: | Properties |
+| `HeaderIcon` | :check_box: | Properties |
+| `ItemsHeader` | :check_box: | Properties |
+| `ItemsFooter` | :check_box: | Properties |
+| `IsExpanded` | :check_box: | Properties |
+| `Expanded` | :x: | Events |
+| `Collapsed` | :x: | Events |
+| `Items` | :check_box: | ItemsControl |
+| `ItemsSource` | :check_box: | ItemsControl |
+| `ItemTemplate` | :check_box: | ItemsControl |
+| `ItemContainerStyleSelector` | :check_box: | ItemsControl |
+
 See the same class in [Community Tookit](https://github.com/CommunityToolkit/Windows) for documentation.
-![](assets/settings-expander.png)
+![](https://raw.githubusercontent.com/HO-COOH/WinUIEssentials/master/assets/settings-expander.png)
 Add this to `App.xaml` (UWP)
 ```xml
 <Application.Resources>

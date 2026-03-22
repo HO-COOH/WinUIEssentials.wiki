@@ -1,8 +1,15 @@
 ## Segmented --- *namespace `Segmented`*
+
+## Properties (WinUI3 IDL)
+
+| Name | IsDependencyProperty | Description |
+|---|---|---|
+| `N/A` | :x: | No corresponding `WinUI3Package` IDL runtimeclass was found for this component. |
+
 Almost like the `Segmented` control in [Community Toolkit](https://github.com/CommunityToolkit/Windows) but with more customizations.
 
 - Animated selected-item transition
-![](assets/segmented-item-animation.gif)
+![](https://raw.githubusercontent.com/HO-COOH/WinUIEssentials/master/assets/segmented-item-animation.gif)
 - Does not limited to `Icon + Text`. Use any UIElement
 ```xml
 <essential:SegmentedItem>
@@ -35,7 +42,7 @@ Almost like the `Segmented` control in [Community Toolkit](https://github.com/Co
     </essential:SegmentedItem>
 </essential:Segmented>
 ```
-![](assets/button-style-segmented.png)
+![](https://raw.githubusercontent.com/HO-COOH/WinUIEssentials/master/assets/button-style-segmented.png)
 - Support vertical layout
 ```xml
 <essential:Segmented>

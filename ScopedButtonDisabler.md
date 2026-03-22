@@ -1,4 +1,11 @@
 ## ScopedButtonDisabler
+
+## Properties (WinUI3 IDL)
+
+| Name | IsDependencyProperty | Description |
+|---|---|---|
+| `N/A` | :x: | No corresponding `WinUI3Package` IDL runtimeclass was found for this component. |
+
 ```cpp
 #include <ScopedButtonDisabler.hpp>
 ```
@@ -17,4 +24,4 @@ winrt::Windows::Storage::Pickers::FileOpenPicker picker;
 picker.FileTypeFilter().Append(L"*");
 auto file = co_await picker.PickSingleFileAsync();
 ```
-![](./assets/shimmer-dark.gif)
+![](https://raw.githubusercontent.com/HO-COOH/WinUIEssentials/master/assets/shimmer-dark.gif)

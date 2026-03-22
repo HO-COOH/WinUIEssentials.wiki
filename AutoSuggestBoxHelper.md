@@ -1,4 +1,11 @@
 ## AutoSuggestBoxHelper
+
+## Properties (WinUI3 IDL)
+
+| Name | IsDependencyProperty | Description |
+|---|---|---|
+| `AcrylicWorkaround` | :check_box: | Attached/static dependency property. |
+
 The WinUI3's built-in `AutoSuggestBox` does not have [Acrylic background](https://github.com/microsoft/microsoft-ui-xaml/issues/10590). We fixed it for you. To use it, simply add `AutoSuggestBoxHelper.AcrylicWorkaround="True"` as an attached property on your `AutoSuggestBox`.
 
 ```xml
@@ -7,4 +14,4 @@ The WinUI3's built-in `AutoSuggestBox` does not have [Acrylic background](https:
 ```
 |Before|After|
 |------|-----|
-|![](assets/autosuggestbox-original.png)|![](assets/autosuggestbox-fixed.png)|
+|![](https://raw.githubusercontent.com/HO-COOH/WinUIEssentials/master/assets/autosuggestbox-original.png)|![](https://raw.githubusercontent.com/HO-COOH/WinUIEssentials/master/assets/autosuggestbox-fixed.png)|

@@ -1,4 +1,11 @@
 ## ComboBoxHelper
+
+## Properties (WinUI3 IDL)
+
+| Name | IsDependencyProperty | Description |
+|---|---|---|
+| `AcrylicWorkaround` | :check_box: | Attached/static dependency property. |
+
 The WinUI3's built-in `ComboBox` does not have [Acrylic background](https://github.com/microsoft/microsoft-ui-xaml/issues/9523). We fixed it for you. To use it, simply add `ComboBoxHelper.AcrylicWorkaround="True"` as an attached property on your `ComboBox`.
 
 ```xml
@@ -15,4 +22,4 @@ The WinUI3's built-in `ComboBox` does not have [Acrylic background](https://gith
 ```
 |Before|After|
 |------|-----|
-|![](assets/combobox-original.png)|![](assets/combobox-fixed.png)|
+|![](https://raw.githubusercontent.com/HO-COOH/WinUIEssentials/master/assets/combobox-original.png)|![](https://raw.githubusercontent.com/HO-COOH/WinUIEssentials/master/assets/combobox-fixed.png)|

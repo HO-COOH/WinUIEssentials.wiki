@@ -1,5 +1,12 @@
 ## CustomMicaBackdrop
-![](./assets/backdrop.gif)
+
+## Properties (WinUI3 IDL)
+
+| Name | IsDependencyProperty | Description |
+|---|---|---|
+| `Kind` | :check_box: | `Microsoft.UI.Composition.SystemBackdrops.MicaKind` property. |
+
+![](https://raw.githubusercontent.com/HO-COOH/WinUIEssentials/master/assets/backdrop.gif)
 A customizable mica backdrop with bindable properties, and can be set as active when the window is inactive.
 
 |Property| Type | DependencyProperty? |

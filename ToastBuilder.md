@@ -1,4 +1,11 @@
 ### ToastBuilder --- *namespace `ToastBuilder`*
+
+## Properties (WinUI3 IDL)
+
+| Name | IsDependencyProperty | Description |
+|---|---|---|
+| `N/A` | :x: | No corresponding `WinUI3Package` IDL runtimeclass was found for this component. |
+
 Strongly-typed, declarative toast notification elements to quickly build toast notifications, as if you are writing XAML. [Schema here.](https://learn.microsoft.com/en-us/uwp/schemas/tiles/toastschema/root-elements) 
 Example usage:
 <table>

@@ -1,4 +1,11 @@
 ## ModernStandardWindowContextMenu
+
+## Properties (WinUI3 IDL)
+
+| Name | IsDependencyProperty | Description |
+|---|---|---|
+| `Window` | :x: | `Microsoft.UI.Xaml.Window` property. |
+
 A modern XAML-based window context menu to replace the traditional win32 menu when you right-click the window titlebar. 
 It supports uses on both `Essential:WindowEx` and a normal `Microsoft.UI.Xaml.Window`. 
 The icons are hard-coded glyphs so you get the same appearance on both Windows 10 & Windows 11.
@@ -26,4 +33,4 @@ It also listens to window style changes, so it shows the correct menu item in wh
 </Window>
 ```
 
-![](assets/window-context-menu.gif)
+![](https://raw.githubusercontent.com/HO-COOH/WinUIEssentials/master/assets/window-context-menu.gif)

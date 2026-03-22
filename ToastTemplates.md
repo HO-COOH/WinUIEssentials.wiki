@@ -1,4 +1,11 @@
 ### ToastTemplates --- *namespace `ToastTemplates`*
+
+## Properties (WinUI3 IDL)
+
+| Name | IsDependencyProperty | Description |
+|---|---|---|
+| `N/A` | :x: | No corresponding `WinUI3Package` IDL runtimeclass was found for this component. |
+
 The [built-in templates](https://learn.microsoft.com/en-us/uwp/api/windows.ui.notifications.toasttemplatetype?view=winrt-22621) re-written to strongly-typed classes that derived from `winrt::Windows::UI::Notification::ToastNotification`, so that you can directly use them as arguments for`winrt::Windows::UI::Notifications::ToastNotificationManager`. Example usage:
 ```cpp
 #include <ToastTemplates.hpp>

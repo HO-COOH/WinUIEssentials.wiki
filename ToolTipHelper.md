@@ -1,4 +1,11 @@
 ## ToolTipHelper
+
+## Properties (WinUI3 IDL)
+
+| Name | IsDependencyProperty | Description |
+|---|---|---|
+| `AcrylicWorkaround` | :check_box: | Attached/static dependency property. |
+
 The WinUI3's built-in `ToolTip` does not have Acrylic background. We fixed it for you. To use it, simply add `ToolTipHelper.AcrylicWorkaround="True"` as an attached property on your `ToolTip`.
 ```xml
 <Button Content="Button with a simple ToolTip.">
@@ -9,4 +16,4 @@ The WinUI3's built-in `ToolTip` does not have Acrylic background. We fixed it fo
 ```
 |Before|After|
 |------|-----|
-|![](assets/tooltip-original.png)|![](assets/tooltip-fixed.png)|
+|![](https://raw.githubusercontent.com/HO-COOH/WinUIEssentials/master/assets/tooltip-original.png)|![](https://raw.githubusercontent.com/HO-COOH/WinUIEssentials/master/assets/tooltip-fixed.png)|

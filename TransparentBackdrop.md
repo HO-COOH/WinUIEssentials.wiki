@@ -1,4 +1,11 @@
 ## TransparentBackdrop --- *namespace `TransparentBackdrop*
+
+## Properties (WinUI3 IDL)
+
+| Name | IsDependencyProperty | Description |
+|---|---|---|
+| `N/A` | :x: | No corresponding `WinUI3Package` IDL runtimeclass was found for this component. |
+
 Make your `WindowEx` fully transparent.
 ```xml
 <essential:WindowEx
@@ -8,7 +15,7 @@ Make your `WindowEx` fully transparent.
     <essential:WindowEx.SystemBackdrop>
 </essential:WindowEx>
 ```
-![](assets/transparent-window.png)
+![](https://raw.githubusercontent.com/HO-COOH/WinUIEssentials/master/assets/transparent-window.png)
 
 - left: ExtendContentIntoTitleBar
 - right: Win32 Titlebar

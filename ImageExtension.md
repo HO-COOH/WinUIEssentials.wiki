@@ -1,4 +1,11 @@
 ## ImageExtension
+
+## Properties (WinUI3 IDL)
+
+| Name | IsDependencyProperty | Description |
+|---|---|---|
+| `FallbackSource` | :check_box: | Attached/static dependency property. |
+
 Automatically display a fallback image when `Image` failed to load.
 Usage:
 

@@ -1,4 +1,14 @@
 ## ProgressBarEx --- *namespace `ProgressBarEx`*
+
+## Properties (WinUI3 IDL)
+
+| Name | IsDependencyProperty | Description |
+|---|---|---|
+| `HighColor` | :check_box: | HighColor for the highlight color |
+| `BaseColor` | :check_box: | Base for the rest of the progress background color |
+| `Percent` | :check_box: | 0~100 |
+| `Value` | :check_box: | 0~1.0 |
+
 A progress bar with animated highlight colors (and animated progress). Default to vista-like styles but also allows you to customize its color.
 
 |Property| DependencyProperty? | Description
@@ -9,7 +19,7 @@ A progress bar with animated highlight colors (and animated progress). Default t
 |Percent | :white_check_mark: | range: 0~100 
 |Value | :white_check_mark: | normalized percent, range: 0.0~1.0
 
-![](assets/progressbarex.gif)
+![](https://raw.githubusercontent.com/HO-COOH/WinUIEssentials/master/assets/progressbarex.gif)
 Add this to `App.xaml` (UWP)
 ```xml
 <Application.Resources>

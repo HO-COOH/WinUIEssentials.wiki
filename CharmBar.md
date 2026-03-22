@@ -1,4 +1,11 @@
 ## CharmBar
+
+## Properties (WinUI3 IDL)
+
+| Name | IsDependencyProperty | Description |
+|---|---|---|
+| `N/A` | :x: | No corresponding `WinUI3Package` IDL runtimeclass was found for this component. |
+
 Installing this nuget ~~will automatically add `Desktop Extension` to your UWP project~~ 
 **then add a `      <WinUIEssentialAddDesktopExtension>true</WinUIEssentialAddDesktopExtension>` under `PropertyGroup` node in your `vcxproj` file**
 
@@ -26,7 +33,7 @@ so  you can use the good-ol Windows 8 style charm bar. This package further simp
     </ResourceDictionary>
 </Application.Resources>
 ```
-![](assets/global-settings.png)
+![](https://raw.githubusercontent.com/HO-COOH/WinUIEssentials/master/assets/global-settings.png)
 - Define local settings, where you put instance of `SettingsPaneEx` directly in UI as any other xaml controls.
 ```xml
 <Page
@@ -40,7 +47,7 @@ so  you can use the good-ol Windows 8 style charm bar. This package further simp
     </StackPanel>
 </Page>
 ```
-![](assets/local-settings.png)
+![](https://raw.githubusercontent.com/HO-COOH/WinUIEssentials/master/assets/local-settings.png)
 
 Define keyboard shortcuts with `SettingsPaneEx.KeyboardAccelerator` property.
 ```

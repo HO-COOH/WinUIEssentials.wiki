@@ -1,4 +1,13 @@
 ## SwitchPresenter
+
+## Properties (WinUI3 IDL)
+
+| Name | IsDependencyProperty | Description |
+|---|---|---|
+| `CurrentCase` | :check_box: | `Case` property. |
+| `SwitchCases` | :check_box: | `CaseCollection` property. |
+| `Value` | :check_box: | `Object` property. |
+
 Almost the same as community's `SwitchPresenter`. But lacking reflection in C++ means you need to explicitly write out the value type in xaml in `Case.Value` property.
 
 For example, if you binding the `SwitchPresenter.Value` to a `Boolean`, you need to write the `Case.Value` to `<x:Boolean>True</x:String>`:

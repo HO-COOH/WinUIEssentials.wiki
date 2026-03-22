@@ -1,5 +1,12 @@
 ## Convert
 
+## Properties (WinUI3 IDL)
+
+| Name | IsDependencyProperty | Description |
+|---|---|---|
+| `N/A` | :x: | No corresponding `WinUI3Package` IDL runtimeclass was found for this component. |
+
+
 And most of the time when you are NOT using `ConverterGroup`, you should consider using the static functions in `Convert` class.
 All of the above converters have corresponding static functions in `Convert` that you can use with `x:Bind` directly. Here are the complete list.
 ```
