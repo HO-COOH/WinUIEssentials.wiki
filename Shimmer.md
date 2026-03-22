@@ -4,7 +4,7 @@
 
 | Name | IsDependencyProperty | Description |
 |---|---|---|
-| `IsLoading` | :check_box: | `Boolean` property. |
+| `IsLoading` | :white_check_mark: | `Boolean` property. |
 
 Similar to the `Shimmer` in Community Toolkit, but it's a `ContentControl`, which allows you to directly put content into it, making it easier to use.
 Also, the `ShimmerGradientStops` is a resource of type `Windows.UI.Xaml.Media.GradientStopCollection` which allows to be override.

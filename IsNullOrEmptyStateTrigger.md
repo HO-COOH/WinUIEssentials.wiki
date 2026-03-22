@@ -4,4 +4,4 @@
 
 | Name | IsDependencyProperty | Description |
 |---|---|---|
-| `Value` | :check_box: | `Object` property. |
+| `Value` | :white_check_mark: | `Object` property. |

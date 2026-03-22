@@ -4,7 +4,7 @@
 
 | Name | IsDependencyProperty | Description |
 |---|---|---|
-| `AcrylicWorkaround` | :check_box: | Attached/static dependency property. |
+| `AcrylicWorkaround` | :white_check_mark: | Attached/static dependency property. |
 
 The WinUI3's built-in `TimePicker` does not have Acrylic background. We fixed it for you. To use it, simply add `TimePickerHelper.AcrylicWorkaround="True"` as an attached property on your `TimePicker`.
 ```xml

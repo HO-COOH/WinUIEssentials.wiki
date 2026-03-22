@@ -4,13 +4,13 @@
 
 | Name | IsDependencyProperty | Description |
 |---|---|---|
-| `Speed` | :check_box: | `Double` property. |
-| `RepeatBehavior` | :check_box: | `Microsoft.UI.Xaml.Media.Animation.RepeatBehavior` property. |
-| `Behavior` | :check_box: | `MarqueeBehavior` property. |
-| `Direction` | :check_box: | `MarqueeDirection` property. |
-| `Text` | :check_box: | `String` property. |
-| `PauseOnHover` | :check_box: | `Boolean` property. |
-| `IntervalSpace` | :check_box: | `Double` property. |
+| `Speed` | :white_check_mark: | `Double` property. |
+| `RepeatBehavior` | :white_check_mark: | `Microsoft.UI.Xaml.Media.Animation.RepeatBehavior` property. |
+| `Behavior` | :white_check_mark: | `MarqueeBehavior` property. |
+| `Direction` | :white_check_mark: | `MarqueeDirection` property. |
+| `Text` | :white_check_mark: | `String` property. |
+| `PauseOnHover` | :white_check_mark: | `Boolean` property. |
+| `IntervalSpace` | :white_check_mark: | `Double` property. |
 
 Enhanced version of `MarqueeText` in the community toolkit.
 ![](https://raw.githubusercontent.com/HO-COOH/WinUIEssentials/master/assets/marquee-text.png)

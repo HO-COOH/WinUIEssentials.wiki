@@ -29,4 +29,4 @@
 | `ContextMenu` | :x: | Win32WindowStyle |
 | `Icon` | :x: | Win32WindowStyle |
 | `Hwnd` | :x: | Microsoft.UI.Windowing.AppWindow AppWindow{ get; }; |
-| `NonClientRegionKind` | :check_box: | Win32WindowStyle |
+| `NonClientRegionKind` | :white_check_mark: | Win32WindowStyle |

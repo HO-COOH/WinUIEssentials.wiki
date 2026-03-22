@@ -4,7 +4,7 @@
 
 | Name | IsDependencyProperty | Description |
 |---|---|---|
-| `AcrylicWorkaround` | :check_box: | Attached/static dependency property. |
+| `AcrylicWorkaround` | :white_check_mark: | Attached/static dependency property. |
 
 The WinUI3's built-in `AutoSuggestBox` does not have [Acrylic background](https://github.com/microsoft/microsoft-ui-xaml/issues/10590). We fixed it for you. To use it, simply add `AutoSuggestBoxHelper.AcrylicWorkaround="True"` as an attached property on your `AutoSuggestBox`.
 

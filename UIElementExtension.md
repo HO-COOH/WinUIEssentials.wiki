@@ -4,7 +4,7 @@
 
 | Name | IsDependencyProperty | Description |
 |---|---|---|
-| `ClipToBounds` | :check_box: | Attached/static dependency property. |
+| `ClipToBounds` | :white_check_mark: | Attached/static dependency property. |
 
 See the same class in [Community Toolkit](https://github.com/CommunityToolkit/Windows) for documentation.
 Usage:

@@ -4,10 +4,10 @@
 
 | Name | IsDependencyProperty | Description |
 |---|---|---|
-| `HighColor` | :check_box: | HighColor for the highlight color |
-| `BaseColor` | :check_box: | Base for the rest of the progress background color |
-| `Percent` | :check_box: | 0~100 |
-| `Value` | :check_box: | 0~1.0 |
+| `HighColor` | :white_check_mark: | HighColor for the highlight color |
+| `BaseColor` | :white_check_mark: | Base for the rest of the progress background color |
+| `Percent` | :white_check_mark: | 0~100 |
+| `Value` | :white_check_mark: | 0~1.0 |
 
 A progress bar with animated highlight colors (and animated progress). Default to vista-like styles but also allows you to customize its color.
 

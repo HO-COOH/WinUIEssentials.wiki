@@ -4,9 +4,9 @@
 
 | Name | IsDependencyProperty | Description |
 |---|---|---|
-| `CurrentCase` | :check_box: | `Case` property. |
-| `SwitchCases` | :check_box: | `CaseCollection` property. |
-| `Value` | :check_box: | `Object` property. |
+| `CurrentCase` | :white_check_mark: | `Case` property. |
+| `SwitchCases` | :white_check_mark: | `CaseCollection` property. |
+| `Value` | :white_check_mark: | `Object` property. |
 
 Almost the same as community's `SwitchPresenter`. But lacking reflection in C++ means you need to explicitly write out the value type in xaml in `Case.Value` property.
 

@@ -4,7 +4,7 @@
 
 | Name | IsDependencyProperty | Description |
 |---|---|---|
-| `From` | :check_box: | `String` property. |
-| `To` | :check_box: | `String` property. |
+| `From` | :white_check_mark: | `String` property. |
+| `To` | :white_check_mark: | `String` property. |
 
 Note: For the reason of lacking reflection, we cannot implement `IsEqualStateTrigger

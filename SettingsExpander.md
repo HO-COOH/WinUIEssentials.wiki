@@ -4,19 +4,19 @@
 
 | Name | IsDependencyProperty | Description |
 |---|---|---|
-| `Content` | :check_box: | Properties |
-| `Header` | :check_box: | Properties |
-| `Description` | :check_box: | Properties |
-| `HeaderIcon` | :check_box: | Properties |
-| `ItemsHeader` | :check_box: | Properties |
-| `ItemsFooter` | :check_box: | Properties |
-| `IsExpanded` | :check_box: | Properties |
+| `Content` | :white_check_mark: | Properties |
+| `Header` | :white_check_mark: | Properties |
+| `Description` | :white_check_mark: | Properties |
+| `HeaderIcon` | :white_check_mark: | Properties |
+| `ItemsHeader` | :white_check_mark: | Properties |
+| `ItemsFooter` | :white_check_mark: | Properties |
+| `IsExpanded` | :white_check_mark: | Properties |
 | `Expanded` | :x: | Events |
 | `Collapsed` | :x: | Events |
-| `Items` | :check_box: | ItemsControl |
-| `ItemsSource` | :check_box: | ItemsControl |
-| `ItemTemplate` | :check_box: | ItemsControl |
-| `ItemContainerStyleSelector` | :check_box: | ItemsControl |
+| `Items` | :white_check_mark: | ItemsControl |
+| `ItemsSource` | :white_check_mark: | ItemsControl |
+| `ItemTemplate` | :white_check_mark: | ItemsControl |
+| `ItemContainerStyleSelector` | :white_check_mark: | ItemsControl |
 
 See the same class in [Community Tookit](https://github.com/CommunityToolkit/Windows) for documentation.
 ![](https://raw.githubusercontent.com/HO-COOH/WinUIEssentials/master/assets/settings-expander.png)

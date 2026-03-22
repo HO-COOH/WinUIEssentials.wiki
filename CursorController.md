@@ -4,7 +4,7 @@
 
 | Name | IsDependencyProperty | Description |
 |---|---|---|
-| `Type` | :check_box: | Attached/static dependency property. |
+| `Type` | :white_check_mark: | Attached/static dependency property. |
 
 Xaml helper for controlling the cursor type when mouse enters. 
 Value for `Type` is [CoreCursorType enum](https://learn.microsoft.com/en-us/uwp/api/windows.ui.core.corecursortype?view=winrt-22621). Usage:

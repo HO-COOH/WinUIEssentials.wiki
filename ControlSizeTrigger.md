@@ -4,10 +4,10 @@
 
 | Name | IsDependencyProperty | Description |
 |---|---|---|
-| `CanTrigger` | :check_box: | `Boolean` property. |
-| `MaxWidth` | :check_box: | `Double` property. |
-| `MinWidth` | :check_box: | `Double` property. |
-| `MaxHeight` | :check_box: | `Double` property. |
-| `MinHeight` | :check_box: | `Double` property. |
-| `TargetElement` | :check_box: | `Microsoft.UI.Xaml.FrameworkElement` property. |
+| `CanTrigger` | :white_check_mark: | `Boolean` property. |
+| `MaxWidth` | :white_check_mark: | `Double` property. |
+| `MinWidth` | :white_check_mark: | `Double` property. |
+| `MaxHeight` | :white_check_mark: | `Double` property. |
+| `MinHeight` | :white_check_mark: | `Double` property. |
+| `TargetElement` | :white_check_mark: | `Microsoft.UI.Xaml.FrameworkElement` property. |
 | `IsActive` | :x: | `Boolean` property. |

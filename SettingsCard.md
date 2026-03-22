@@ -4,14 +4,14 @@
 
 | Name | IsDependencyProperty | Description |
 |---|---|---|
-| `Header` | :check_box: | properties |
-| `Description` | :check_box: | properties |
-| `HeaderIcon` | :check_box: | properties |
-| `ActionIcon` | :check_box: | properties |
-| `ActionIconToolTip` | :check_box: | properties |
-| `IsClickEnabled` | :check_box: | properties |
-| `IsActionIconVisible` | :check_box: | properties |
-| `ContentAlignment` | :check_box: | properties |
+| `Header` | :white_check_mark: | properties |
+| `Description` | :white_check_mark: | properties |
+| `HeaderIcon` | :white_check_mark: | properties |
+| `ActionIcon` | :white_check_mark: | properties |
+| `ActionIconToolTip` | :white_check_mark: | properties |
+| `IsClickEnabled` | :white_check_mark: | properties |
+| `IsActionIconVisible` | :white_check_mark: | properties |
+| `ContentAlignment` | :white_check_mark: | properties |
 
 See the same class in [Community Tookit](https://github.com/CommunityToolkit/Windows) for documentation.
 - Add this to `App.xaml` (UWP)

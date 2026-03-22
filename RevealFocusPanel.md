@@ -4,7 +4,7 @@
 
 | Name | IsDependencyProperty | Description |
 |---|---|---|
-| `AttachToPanel` | :check_box: | Attached/static dependency property. |
+| `AttachToPanel` | :white_check_mark: | Attached/static dependency property. |
 
 Missing the good-ol Reveal Focus effect from UWP? We bring it back to you! For detailed usage, please download the [Example Gallery](https://apps.microsoft.com/detail/9PCC690BCMT9?hl=en-us&gl=US&ocid=pdpshare) and see for yourself!
 |Light|Dark|
