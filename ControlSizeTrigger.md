@@ -1,0 +1,1 @@
+### ControlSizeTrigger --- *namespace `ControlSizeTrigger`*
